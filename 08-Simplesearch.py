@@ -6,3 +6,4 @@ if search_term in names:
     print(f"{search_term} was found in the list!")
 else:
     print(f"{search_term} was not found in the list.")
+print
